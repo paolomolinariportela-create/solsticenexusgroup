@@ -1,0 +1,1378 @@
+<html lang="pt-BR"><head><script>(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExYjc0YTUyNzgwMDk5ZjEzNDY0MmNlZWM3ZGE4MjNkMTc4MDc2ZjIiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIxMjE4MTU1MjM2NzQ5NjMxMzU4MiIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJjXzE2YzE0M2Y4ODAxMjM4NWVfaW5kZXguaHRtbC03ODUifSwiZXhwIjoxNzY0ODUxODk0LCJpYXQiOjE3NjQ4NDgyOTQsImFsZyI6IlJTMjU2In0.lPMrWdVeDVVRKKDOMji_K4gywh7_jRchr7y1ya4v-M3G0e4edV3gBHyyT0BmwDd8OqWxt1FyOocED-KElCTB5KUh1K5Hou1HK01NXcU-RzxWtZwAwzUo20veFUS2THNCHUIDET_zg05uDH3yMkL21muXdzV9jdaD25qDB6KxBLy5DcHfmOP_m-xxQ0VwwO_SZAZj-U1yeiIEVjkhzbFdBtsZWcQShr6tdMURPlv8H7LpHXkYSNUyPApOfAE-mBVrCuAVOZcZsfCRTjGfnRB1CSzfMlZiwkH8l8-v9hyz3gDTh5eA0bzxpFAzhuuRCYwsV3mTe7kVo5S0cCayYoUkQw","c_16c143f88012385e_index.html-785")</script><script>'use strict';var h=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function l(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var n=l(this);
+function p(a,b){if(b)a:{var d=n;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&h(d,a,{configurable:!0,writable:!0,value:b})}}function r(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function t(a){return r(a())}
+p("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});p("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function u(a,b){const d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);const c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var v=(()=>{let a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){const b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let x=null;function y(a={}){return x?x:a.l?x=a.l:x=w(window.getComputedStyle(document.documentElement))}function z(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function A(a,b={}){var d;if(!(d=b.width)){d=z(a,"border-left-width");var c=z(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=z(a,"border-top-width"),c=z(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function B(a){return new Promise((b,d)=>{const c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function C(a){return t(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function D(a,b,d){return t(function*(){const c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return C(c)})}
+var E=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||E(a,b)};function F(a,b){return y(b).map(d=>{const c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function G(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=v();try{b.className=`${b.className} ${f}`}catch(k){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=F(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function H(a){return a.search(/^(data:)/)!==-1}function I(a,b,d){return t(function*(){const c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);const e=yield c.blob();return new Promise((f,g)=>{const k=new FileReader;k.onerror=g;k.onloadend=()=>{try{f(d({o:c,result:k.result}))}catch(m){g(m)}};k.readAsDataURL(e)})})}const J={};function K(a,b,d){let c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function L(a,b,d){return t(function*(){const c=K(a,b,d.C);if(J[c]!=null)return J[c];d.u&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());let e;try{const f=yield I(a,d.i,({o:g,result:k})=>{b||(b=g.headers.get("Content-Type")||"");return k.split(/,/)[1]});e=`data:${b};base64,${f}`}catch(f){e=d.B||""}return J[c]=e})};const M={P:"application/font-woff",R:"application/font-woff",N:"application/font-truetype",v:"application/vnd.ms-fontobject",H:"image/png",F:"image/jpeg",D:"image/jpeg",A:"image/gif",M:"image/tiff",L:"image/svg+xml",O:"image/webp"};function N(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function O(a){return t(function*(){const b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):B(b)})}function aa(a,b){return t(function*(){if(a.currentSrc){var d=document.createElement("canvas");const c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return B(d)}d=a.poster;d=yield L(d,M[N(d).toLowerCase()]||"",b);return B(d)})}
+function ba(a,b){return t(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield P(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ca(a,b){return t(function*(){return E(a,HTMLCanvasElement)?O(a):E(a,HTMLVideoElement)?aa(a,b):E(a,HTMLIFrameElement)?ba(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function da(a,b,d){return t(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;let c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(E(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||E(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>P(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function ea(a,b,d){const c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):y(d).forEach(f=>{let g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);E(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function fa(a,b){E(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function ha(a,b){return t(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){const g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield P(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function P(a,b,d){return t(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ca(c,b)).then(c=>da(a,c,b)).then(c=>{E(c,Element)&&(ea(a,c,b),G(a,c,":before",b),G(a,c,":after",b),E(a,HTMLTextAreaElement)&&(c.textContent=a.value),E(a,HTMLInputElement)&&c.setAttribute("value",a.value),fa(a,c));return c}).then(c=>ha(c,b)):null})};const Q=/url\((['"]?)([^'"]+?)\1\)/g,ia=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,ja=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function ka(a){const b=[];a.replace(Q,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!H(d))}
+function la(a,b,d,c){return t(function*(){try{const e=d?(new URL(b,d||void 0)).toString():b;let f;f=yield L(e,M[N(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function ma(a,{I:b}){return b?a.replace(ja,d=>{for(;;){const [c,,e]=ia.exec(d)||[],f=c,g=e;if(!g)return"";if(g===b)return`src: ${f};`}}):a}
+function R(a,b,d){return t(function*(){if(a.search(Q)===-1)return a;const c=ma(a,d);return ka(c).reduce((e,f)=>e.then(g=>la(g,f,b,d)),Promise.resolve(c))})};function S(a,b,d){return t(function*(){var c;const e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield R(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function na(a,b){return t(function*(){(yield S("background",a,b))||(yield S("background-image",a,b));(yield S("mask",a,b))||(yield S("-webkit-mask",a,b))||(yield S("mask-image",a,b))||(yield S("-webkit-mask-image",a,b))})}
+function oa(a,b){return t(function*(){const d=E(a,HTMLImageElement);if(d&&!H(a.src)||E(a,SVGImageElement)&&!H(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield L(c,M[N(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.m?(...k)=>{try{f(b.m(...k))}catch(m){g(m)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function pa(a,b){return t(function*(){const d=w(a.childNodes).map(c=>T(c,b));yield Promise.all(d).then(()=>a)})}function T(a,b){return t(function*(){E(a,Element)&&(yield na(a,b),yield oa(a,b),yield pa(a,b))})};const U={};function V(a){return t(function*(){var b=U[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return U[a]=b})}function W(a,b){return t(function*(){let d=a.cssText;const c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>t(function*(){let g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return I(g,b.i,({result:k})=>{d=d.replace(f,`url(${k})`);return[f,k]})}));return Promise.all(e).then(()=>d)})}
+function X(a){if(a==null)return[];const b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function qa(a,b){return t(function*(){const d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let k=g+1;f=V(f.href).then(m=>W(m,b)).then(m=>X(m).forEach(q=>{try{e.insertRule(q,q.startsWith("@import")?k+=1:e.cssRules.length)}catch(Da){}})).catch(()=>{});c.push(f)}})}catch(f){const g=a.find(k=>k.href==null)||document.styleSheets[0];e.href!=null&&c.push(V(e.href).then(k=>W(k,b)).then(k=>X(k).forEach(m=>{g.insertRule(m,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function ra(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(Q)!==-1)}function sa(a,b){return t(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=w(a.ownerDocument.styleSheets);d=yield qa(d,b);return ra(d)})}
+function ta(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}const d=new Set;b(a);return d}function ua(a,b){return t(function*(){const d=yield sa(a,b),c=ta(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>R(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function va(a,b){return t(function*(){const d=b.j!=null?b.j:b.K?null:yield ua(a,b);if(d){const c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function wa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b),e=yield P(a,b,!0);yield va(e,b);yield T(e,b);u(e,b);return yield D(e,d,c)})}
+function xa(a,b={}){return t(function*(){const {width:d,height:c}=A(a,b);var e=yield wa(a,b);e=yield B(e);const f=document.createElement("canvas"),g=f.getContext("2d"),k=b.G||window.devicePixelRatio||1,m=b.h||d,q=b.g||c;f.width=m*k;f.height=q*k;!b.J&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=
+16384));f.style.width=`${m}`;f.style.height=`${q}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function ya(a,b={}){return t(function*(){return(yield xa(a,b)).toDataURL()})};const za=["gemini.google.com","corp.google.com","proxy.googlers.com"];function Y(){return document.body.querySelectorAll('[class*="animate"]').length>0}function Z(a){return t(function*(){try{return yield ya(a,{h:a.offsetWidth,g:a.offsetHeight})}catch(d){var b=a.offsetHeight;const c=document.createElement("canvas");c.width=a.offsetWidth;c.height=b;return c.toDataURL("image/png")}})}
+function Aa(){return t(function*(){const a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ba(a){return t(function*(){let b=document.body;if(Y()){var d=yield Aa();b=d;document.body.appendChild(d)}d=yield Z(b);Y()&&document.body.removeChild(b);window.parent.postMessage({type:"SEND_SCREENSHOT",image:d,topOffset:document.documentElement.scrollTop},a.origin)})}function Ca(a){return t(function*(){const b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}
+window.addEventListener("message",a=>t(function*(){if(za.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ba(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ca(a)))}}));
+</script><script>(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script>
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script>((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-2.5-flash-preview-09-2025","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-2.5-flash-image-preview","imageTransformModelName":"gemini-2.5-flash-image-preview","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"]})</script><script>(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acesso Restrito | Solstice Nexus Group - Galpão Logístico Shopee BA</title>
+    <!-- Carregamento do Tailwind CSS e Fonte Inter -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+    <!-- Icones Lucide React (incluindo WhatsApp) -->
+    <script src="https://unpkg.com/lucide@latest" crossorigin="anonymous"></script>
+    
+    <!-- Estilos Personalizados e Tema de Luxo Institucional -->
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d0d0d; /* Carvão Escuro Profundo */
+            color: #f3f4f6; /* Texto Suave */
+        }
+        /* Classe para travar a rolagem enquanto a tela de bloqueio estiver ativa */
+        body.locked {
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        .text-gold {
+            color: #FFC300; /* Ouro Institucional */
+        }
+        .bg-gold-accent {
+            background-color: #FFC300;
+        }
+        .section-separator {
+            border-top: 2px solid #1f1f1f;
+        }
+        .card-bg {
+            background-color: #1a1a1a;
+            box-shadow: 0 4px 6px -1px rgba(255, 195, 0, 0.1), 0 2px 4px -2px rgba(255, 195, 0, 0.06);
+            border: 1px solid #333;
+        }
+        .btn-premium {
+            background-color: #FFC300;
+            color: #000000;
+            transition: all 0.3s ease;
+            font-weight: 700;
+        }
+        .btn-premium:hover {
+            background-color: #e6b100;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(255, 195, 0, 0.4);
+        }
+
+        /* Estilo Alinhado e Profissional para os Dados Financeiros (sem overlap) */
+        .stat-card {
+            padding: 1.5rem;
+            min-height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .stat-main-number {
+            font-size: 2.25rem; 
+            font-weight: 900;
+            line-height: 1.1;
+            color: #FFC300;
+            margin-bottom: 0.5rem;
+        }
+        
+        /* CORREÇÃO PARA OS CARDS DE ENGENHARIA: Hierarquia clara (tamanho contido) */
+        .engineering-feature {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 2rem 1.5rem;
+        }
+        .feature-value {
+            font-size: 2rem; 
+            font-weight: 900;
+            color: #FFC300;
+            margin-bottom: 0.5rem;
+            line-height: 1;
+        }
+        .feature-title {
+             font-size: 1.25rem; 
+             font-weight: 700;
+             color: #FFFFFF;
+             margin-bottom: 0.75rem;
+        }
+
+        /* MARCA D'ÁGUA VISÍVEL (OPACIDADE AUMENTADA) */
+        .watermark-container {
+            position: relative;
+        }
+        .watermark-text {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 18vw; 
+            font-weight: 900;
+            color: rgba(255, 195, 0, 0.04); 
+            pointer-events: none;
+            user-select: none;
+            z-index: -1;
+            white-space: nowrap;
+            opacity: 1; 
+            text-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+        }
+        /* Selo de Aviso de Privacidade */
+        .private-seal {
+            background-color: #c0392b; 
+            color: #fff;
+            padding: 1rem 0;
+            text-align: center;
+            font-size: 1.125rem;
+            font-weight: 600;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+        
+        /* Botão Flutuante do WhatsApp (Inferior) */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            background-color: #25d366; 
+            color: white;
+            padding: 15px 20px;
+            border-radius: 9999px;
+            box-shadow: 0 4px 12px rgba(37, 211, 102, 0.6);
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.05) translateY(-2px);
+            background-color: #128c7e;
+        }
+
+        /* Botão Flutuante de Download (Acima do WhatsApp) */
+        .download-float {
+            position: fixed;
+            bottom: 90px; /* 20px (bottom) + ~54px (whatsapp height) + 16px (gap) */
+            right: 20px;
+            z-index: 100;
+            background-color: #FFC300; /* Gold */
+            color: #000;
+            padding: 15px 20px;
+            border-radius: 9999px;
+            box-shadow: 0 4px 12px rgba(255, 195, 0, 0.4);
+            transition: transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            border: none;
+            cursor: pointer;
+            font-weight: 700;
+        }
+        .download-float:hover {
+            transform: scale(1.05) translateY(-2px);
+            background-color: #e6b100;
+        }
+
+        .chart-bar {
+            height: 20px;
+            margin-bottom: 8px;
+            border-radius: 4px;
+            transition: width 1s ease-out;
+        }
+        
+        /* TELA DE BLOQUEIO (LOCK SCREEN) */
+        #lock-screen {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #000000;
+            z-index: 9999; /* Fica acima de tudo */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .lock-content {
+            background-color: #111;
+            padding: 40px;
+            border: 1px solid #333;
+            border-top: 4px solid #FFC300;
+            border-radius: 8px;
+            max-width: 450px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 0 50px rgba(255, 195, 0, 0.15);
+        }
+    </style>
+    <script>
+        const CORRECT_PASSWORD = "Solstice2025";
+
+        // Função que verifica a senha na tela de bloqueio inicial
+        function checkGlobalPassword() {
+            const input = document.getElementById('global-password-input').value;
+            const errorElement = document.getElementById('global-password-error');
+            const lockScreen = document.getElementById('lock-screen');
+            const body = document.body;
+
+            if (input === CORRECT_PASSWORD) {
+                // Senha correta: remove a tela de bloqueio
+                lockScreen.style.opacity = '0';
+                lockScreen.style.transition = 'opacity 0.5s ease';
+                setTimeout(() => {
+                    lockScreen.style.display = 'none';
+                    body.classList.remove('locked'); // Libera a rolagem
+                }, 500);
+            } else {
+                errorElement.textContent = 'Chave de acesso inválida.';
+            }
+        }
+
+        // Permitir Enter para enviar senha
+        function handleEnterKey(event) {
+            if (event.key === 'Enter') {
+                checkGlobalPassword();
+            }
+        }
+
+        // --- FUNÇÃO INTELIGENTE: Baixa o Próprio Arquivo HTML (Travado) ---
+        function downloadForClient() {
+            // Pega o código HTML atual da página
+            let htmlContent = document.documentElement.outerHTML;
+
+            // REGRA DE SEGURANÇA: 
+            // Mesmo que você esteja vendo a página desbloqueada agora,
+            // vamos garantir que o arquivo baixado esteja TRAVADO (Locked).
+            
+            // 1. Remove qualquer estilo que esteja escondendo a tela de bloqueio
+            // (Substitui style="... display: none;" por vazio)
+            htmlContent = htmlContent.replace(/id="lock-screen">]*>/, 'id="lock-screen">');
+
+            // 2. Garante que o corpo da página tenha a classe "locked"
+            // (Isso impede a rolagem inicial)
+            if (!htmlContent.includes('watermark-container locked')) {
+                htmlContent = htmlContent.replace('watermark-container"', 'watermark-container locked"');
+            }
+
+            // Cria o arquivo para download
+            const blob = new Blob([htmlContent], { type: 'text/html' });
+            const url = window.URL.createObjectURL(blob);
+            
+            const a = document.createElement('a');
+            a.style.display = 'none';
+            a.href = url;
+            a.download = 'Dossie_Shopee_Confidencial.html'; // Nome do arquivo
+            
+            document.body.appendChild(a);
+            a.click();
+            
+            window.URL.revokeObjectURL(url);
+            document.body.removeChild(a);
+
+            alert("ARQUIVO PRONTO PARA ENVIO!\n\nO arquivo 'Dossie_Shopee_Confidencial.html' foi baixado.\n\nEnvie este arquivo para seu cliente (WhatsApp Web ou Email).\nQuando ele abrir, a senha será exigida.");
+        }
+
+        function handleShare() {
+            // Compartilhamento direto
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Dossiê Solstice Nexus',
+                    text: 'Oportunidade de Investimento Shopee BA',
+                    url: window.location.href
+                }).catch(console.error);
+            } else {
+                alert("Copie o link do navegador para compartilhar.");
+            }
+        }
+        
+        // Inicialização: Focar no input de senha
+        window.onload = function() {
+            const input = document.getElementById('global-password-input');
+            if(input) input.focus();
+        }
+    </script>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.relative{position:relative}.sticky{position:sticky}.top-0{top:0px}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-10{margin-bottom:2.5rem}.mb-12{margin-bottom:3rem}.mb-16{margin-bottom:4rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.ml-2{margin-left:0.5rem}.ml-3{margin-left:0.75rem}.mr-2{margin-right:0.5rem}.mr-3{margin-right:0.75rem}.mt-10{margin-top:2.5rem}.mt-16{margin-top:4rem}.mt-2{margin-top:0.5rem}.mt-3{margin-top:0.75rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.hidden{display:none}.h-16{height:4rem}.h-5{height:1.25rem}.h-6{height:1.5rem}.min-h-screen{min-height:100vh}.w-16{width:4rem}.w-5{width:1.25rem}.w-6{width:1.5rem}.w-full{width:100%}.max-w-3xl{max-width:48rem}.max-w-4xl{max-width:56rem}.max-w-6xl{max-width:72rem}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-between{justify-content:space-between}.gap-10{gap:2.5rem}.gap-12{gap:3rem}.gap-16{gap:4rem}.gap-8{gap:2rem}.space-x-4 > :not([hidden]) ~ :not([hidden]){--tw-space-x-reverse:0;margin-right:calc(1rem * var(--tw-space-x-reverse));margin-left:calc(1rem * calc(1 - var(--tw-space-x-reverse)))}.space-y-2 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.5rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.rounded{border-radius:0.25rem}.rounded-2xl{border-radius:1rem}.rounded-lg{border-radius:0.5rem}.rounded-xl{border-radius:0.75rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-gray-700{--tw-border-opacity:1;border-color:rgb(55 65 81 / var(--tw-border-opacity, 1))}.border-gray-800{--tw-border-opacity:1;border-color:rgb(31 41 55 / var(--tw-border-opacity, 1))}.border-gray-900{--tw-border-opacity:1;border-color:rgb(17 24 39 / var(--tw-border-opacity, 1))}.bg-\[\#141414\]{--tw-bg-opacity:1;background-color:rgb(20 20 20 / var(--tw-bg-opacity, 1))}.bg-\[\#1a1a1a\]{--tw-bg-opacity:1;background-color:rgb(26 26 26 / var(--tw-bg-opacity, 1))}.bg-\[\#222\]{--tw-bg-opacity:1;background-color:rgb(34 34 34 / var(--tw-bg-opacity, 1))}.bg-black{--tw-bg-opacity:1;background-color:rgb(0 0 0 / var(--tw-bg-opacity, 1))}.bg-gray-600{--tw-bg-opacity:1;background-color:rgb(75 85 99 / var(--tw-bg-opacity, 1))}.bg-gray-700{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.bg-gray-800{--tw-bg-opacity:1;background-color:rgb(31 41 55 / var(--tw-bg-opacity, 1))}.bg-gray-900{--tw-bg-opacity:1;background-color:rgb(17 24 39 / var(--tw-bg-opacity, 1))}.bg-gray-950{--tw-bg-opacity:1;background-color:rgb(3 7 18 / var(--tw-bg-opacity, 1))}.p-10{padding:2.5rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-10{padding-left:2.5rem;padding-right:2.5rem}.px-12{padding-left:3rem;padding-right:3rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.py-24{padding-top:6rem;padding-bottom:6rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.pb-10{padding-bottom:2.5rem}.pb-24{padding-bottom:6rem}.pb-8{padding-bottom:2rem}.pt-16{padding-top:4rem}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-none{line-height:1}.leading-tight{line-height:1.25}.tracking-tight{letter-spacing:-0.025em}.tracking-wider{letter-spacing:0.05em}.tracking-widest{letter-spacing:0.1em}.text-black{--tw-text-opacity:1;color:rgb(0 0 0 / var(--tw-text-opacity, 1))}.text-gray-300{--tw-text-opacity:1;color:rgb(209 213 219 / var(--tw-text-opacity, 1))}.text-gray-400{--tw-text-opacity:1;color:rgb(156 163 175 / var(--tw-text-opacity, 1))}.text-gray-500{--tw-text-opacity:1;color:rgb(107 114 128 / var(--tw-text-opacity, 1))}.text-gray-600{--tw-text-opacity:1;color:rgb(75 85 99 / var(--tw-text-opacity, 1))}.text-red-500{--tw-text-opacity:1;color:rgb(239 68 68 / var(--tw-text-opacity, 1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.placeholder-gray-600::placeholder{--tw-placeholder-opacity:1;color:rgb(75 85 99 / var(--tw-placeholder-opacity, 1))}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-lg{--tw-shadow:0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.transition-colors{transition-property:color, background-color, border-color, fill, stroke, -webkit-text-decoration-color;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, -webkit-text-decoration-color;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.duration-200{transition-duration:200ms}.duration-300{transition-duration:300ms}.hover\:bg-gray-700:hover{--tw-bg-opacity:1;background-color:rgb(55 65 81 / var(--tw-bg-opacity, 1))}.hover\:bg-yellow-500:hover{--tw-bg-opacity:1;background-color:rgb(234 179 8 / var(--tw-bg-opacity, 1))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width: 640px){.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}}@media (min-width: 768px){.md\:inline{display:inline}.md\:hidden{display:none}.md\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.md\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.md\:text-6xl{font-size:3.75rem;line-height:1}}@media (min-width: 1024px){.lg\:col-span-2{grid-column:span 2 / span 2}.lg\:block{display:block}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}}</style></head>
+<body class="min-h-screen watermark-container">
+
+    <!-- TELA DE BLOQUEIO (Inicia visível) -->
+    <div id="lock-screen" style="opacity: 0; transition: opacity 0.5s; display: none;">
+        <div class="lock-content">
+            <div class="mb-6">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="lock" class="lucide lucide-lock w-16 h-16 text-gold mx-auto mb-4"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <h1 class="text-3xl font-bold text-white mb-2">SOLSTICE NEXUS</h1>
+                <p class="text-gold font-semibold tracking-widest text-sm uppercase">Private Investment Access</p>
+            </div>
+            
+            <p class="text-gray-400 mb-6 text-sm">Este documento contém informações confidenciais sobre ativos *Off-Market*. Insira sua credencial para visualizar.</p>
+            
+            <div class="relative w-full mb-4">
+                <input type="password" id="global-password-input" onkeypress="handleEnterKey(event)" placeholder="Senha de Acesso" class="w-full p-4 rounded bg-gray-900 border border-gray-700 text-white text-center text-lg focus:outline-none focus:border-gold placeholder-gray-600 transition-colors">
+            </div>
+            
+            <p id="global-password-error" class="text-red-500 text-sm mb-4 h-5 font-semibold"></p>
+            
+            <button onclick="checkGlobalPassword()" class="w-full py-4 rounded bg-gold-accent hover:bg-yellow-500 text-black font-bold text-lg transition duration-300 shadow-lg">
+                DESBLOQUEAR DOSSIÊ
+            </button>
+            
+            <p class="mt-8 text-gray-600 text-xs">Protected by Institutional Grade Encryption</p>
+        </div>
+    </div>
+
+    <!-- Marca D'água de Confidencialidade -->
+    <div class="watermark-text hidden lg:block">SOLSTICE NEXUS PRIVATE</div>
+
+    <!-- Selo de Exclusivo/Privado -->
+    <div class="private-seal sticky top-0 z-50">
+        AVISO: ACESSO ESTRITAMENTE PRIVADO E CONFIDENCIAL - NÃO COMPARTILHAR
+    </div>
+    
+    <!-- Botão Flutuante de Download DO ARQUIVO (Para Enviar ao Cliente) -->
+    <button onclick="downloadForClient()" class="download-float shadow-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-file-down"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M12 18v-6"></path><path d="m9 15 3 3 3-3"></path></svg>
+        <span class="ml-3 font-semibold text-lg hidden md:inline">Baixar Dossiê para Cliente</span>
+        <span class="ml-2 font-semibold text-sm md:hidden">Baixar HTML</span> <!-- Versão mobile reduzida -->
+    </button>
+
+    <!-- Botão Flutuante do WhatsApp (Link direto) -->
+    <a href="https://wa.me/5511956781382" target="_blank" class="whatsapp-float flex items-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-whatsapp"><path d="M16 2.4c-2.8 0-5.1 1.7-6.2 4.1L5.9 14.1c-.8 2.2-2.1 3.5-3.8 3.5-1.5 0-2.8-.7-3.8-1.7-.8-.8-1.3-2-1.3-3.4 0-1.2.4-2.2 1-3.2L6.1 6.1c1.4-2.6 3.9-4.3 6.8-4.3 3 0 5.6 2 6.8 4.7l1.7 4.1c1 2.4 1.5 5.1 1.5 7.8 0 3.3-1.1 5.9-2.9 7.7-1.7 1.7-3.9 2.6-6.4 2.6-2.6 0-4.9-1-6.7-2.9-1.8-2-2.7-4.5-2.7-7.3 0-2.4.7-4.5 2-6.3l.3-.4c.3-.5.8-.8 1.4-.8h.1c.6 0 1.1.3 1.4.8l.3.4c1 1.7 1.5 3.7 1.5 5.7 0 1.7-.5 3.3-1.5 4.7-.8 1.1-1.9 1.7-3.1 1.7-1.2 0-2.2-.5-3.1-1.4-.8-1-1.3-2.3-1.3-3.7 0-1.8.6-3.4 1.8-4.8l2.7-3.2c1.2-1.4 2.8-2.3 4.6-2.3 1.9 0 3.6.8 4.9 2.3l.6.7c.3.4.8.7 1.4.7h.1c.6 0 1.1-.3 1.4-.8l.3-.4c1-1.7 1.5-3.7 1.5-5.7 0-1.7-.5-3.3-1.5-4.7z"></path></svg>
+        <span class="ml-3 font-semibold text-lg hidden md:inline">Falar com Consultor</span>
+    </a>
+
+    <!-- Header / Introdução ao Ativo -->
+    <header class="pt-16 pb-24 border-b border-gray-800">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <p class="text-lg font-semibold text-gold mb-3 uppercase tracking-wider text-center">DOSSIÊ DE INVESTIMENTO CLASSE A+ | SOLSTICE NEXUS GROUP</p>
+            <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight mb-4 text-center">
+                A Renda Imobiliária Blindada: <span class="text-gold">Fluxo de Caixa Soberano</span>
+            </h1>
+            <p class="text-xl text-gray-400 max-w-4xl mx-auto text-center">
+                O Solstice Nexus Group oferece a aquisição de Cota (20%) em um ativo logístico de excelência: o Mega-Galpão Build-to-Suit (BTS) da Shopee em Simões Filho, Bahia. Rentabilidade Imediata e Garantida.
+            </p>
+            <div class="text-center mt-10 space-x-4">
+                <!-- Botão de WhatsApp direto -->
+                <a href="https://wa.me/5511956781382" target="_blank" class="inline-block px-10 py-4 text-xl rounded-xl btn-premium shadow-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="play-circle" class="lucide lucide-play-circle inline-block w-6 h-6 mr-2"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path><circle cx="12" cy="12" r="10"></circle></svg> Iniciar Análise de Due Diligence
+                </a>
+                
+                <button onclick="downloadForClient()" class="inline-flex items-center px-6 py-4 text-md font-semibold rounded-xl bg-gray-800 text-gray-400 hover:text-gold hover:bg-gray-700 transition duration-200">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="download" class="lucide lucide-download w-5 h-5 mr-2"><path d="M12 15V3"></path><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path></svg> Baixar Dossiê (Arquivo)
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. Visão Geral Financeira -->
+    <section id="financas" class="py-24 section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Análise de Retorno e <span class="text-gold">Previsibilidade Financeira</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- Estatística 1 -->
+                <div class="card-bg rounded-xl stat-card">
+                    <p class="text-lg text-gray-400 mb-1">Renda Mensal Contratada</p>
+                    <p class="stat-main-number">
+                        R$ <span class="block">828.000</span>
+                    </p>
+                    <p class="text-gray-500 text-xs mt-2">Fluxo de caixa imediato (Pago pela Locatária AAA).</p>
+                </div>
+                
+                <!-- Estatística 2 -->
+                <div class="card-bg rounded-xl stat-card">
+                    <p class="text-lg text-gray-400 mb-1">Cap Rate Bruto Anual</p>
+                    <p class="stat-main-number">9,03%</p>
+                    <p class="text-gray-500 text-xs mt-2">Retorno superior para um ativo de baixo risco institucional.</p>
+                </div>
+
+                <!-- Estatística 3 -->
+                <div class="card-bg rounded-xl stat-card">
+                    <p class="text-lg text-gray-400 mb-1">Payback Estimado (Bruto)</p>
+                    <p class="stat-main-number">
+                        11,07 <span class="block text-xl">ANOS</span>
+                    </p>
+                    <p class="text-gray-500 text-xs mt-2">Cobre o investimento com renda em prazo excelente (pré-capital).</p>
+                </div>
+
+                <!-- Estatística 4 -->
+                <div class="card-bg rounded-xl stat-card">
+                    <p class="text-lg text-gray-400 mb-1">Valor da Cota (20%)</p>
+                    <p class="stat-main-number">
+                        R$ <span class="block">110 Mi</span>
+                    </p>
+                    <p class="text-gray-500 text-xs mt-2">Valor do Ativo Total estimado em R$ 550.000.000,00.</p>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-[#1a1a1a] p-10 rounded-xl border border-gray-700">
+                <h3 class="text-2xl font-bold text-gold mb-4 text-center">O Triunfo do Investimento: Renda + Ganho de Capital</h3>
+                <p class="text-lg text-gray-400 text-center max-w-4xl mx-auto">
+                    Este ativo não oferece apenas o rendimento mensal robusto. Ele é um Multiplicador de Capital que combina renda imediata com um forte potencial de **ganho de capital** na revenda, devido à escassez de galpões com estas especificações e à crescente demanda da logística no Nordeste.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 1.1 Comparativo -->
+    <section id="comparativo" class="py-24 bg-[#141414] section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Posicionamento Competitivo: <span class="text-gold">Cap Rate vs. Risco</span>
+            </h2>
+
+            <div class="card-bg p-10 rounded-2xl">
+                <p class="text-gray-300 text-lg mb-8">
+                    Um Cap Rate de 9,03% ao ano é considerado extremamente atrativo para um ativo com as características de risco/qualidade deste. Abaixo, a análise comparativa:
+                </p>
+
+                <div class="space-y-6">
+                    <!-- Item 1 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-bold text-gold">Solstice Nexus Group (Shopee BA)</span>
+                            <span class="font-black text-gold">9,03%</span>
+                        </div>
+                        <div class="chart-bar bg-gold-accent" style="width: 100%;"></div>
+                        <p class="text-gray-500 text-sm">Ativo BTS | Locatário AAA | Risco Baixo</p>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-bold text-white">Média de Ativos Institucionais (BTS/AAA)</span>
+                            <span class="font-semibold text-white">7,5% a 8,5%</span>
+                        </div>
+                        <div class="chart-bar bg-gray-600" style="width: 85%;"></div>
+                        <p class="text-gray-500 text-sm">Média de mercado para imóveis de segurança comparável.</p>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div>
+                        <div class="flex justify-between items-center mb-1">
+                            <span class="font-bold text-white">Renda Fixa de Longo Prazo</span>
+                            <span class="font-semibold text-white">~5% a 7%</span>
+                        </div>
+                        <div class="chart-bar bg-gray-700" style="width: 70%;"></div>
+                        <p class="text-gray-500 text-sm">Retorno nominal, sem o benefício da apreciação de capital (ganho de capital).</p>
+                    </div>
+                </div>
+                <p class="text-lg text-gold mt-8 text-center">
+                    **Conclusão:** O Cap Rate de 9,03% oferece um **Prêmio** ao Investidor, significando que a relação entre o risco (baixo, devido ao BTS/Shopee) e o retorno é extremamente favorável.
+                </p>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 1.2 Análise de Mercado -->
+    <section id="mercado" class="py-24 section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Análise de Mercado: <span class="text-gold">Resiliência do Polo Logístico da Bahia</span>
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">Proeminência do Eixo Simões Filho / RMS</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        Simões Filho está inserida no hub industrial e logístico mais importante do Nordeste (CIA/Aratu). A proeminência da região minimiza o risco de localização:
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🎯</span>
+                            <div>
+                                <strong class="text-white">Acesso Last Mile:</strong> Localizado na divisa com Salvador, garantindo entrega em tempo recorde no maior centro consumidor do estado.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">⚓</span>
+                            <div>
+                                <strong class="text-white">Multimodalidade Comprovada:</strong> Acesso rápido aos Portos de Aratu-Candeias e Salvador.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🏭</span>
+                            <div>
+                                <strong class="text-white">Ancoragem Institucional:</strong> A presença de vizinhos como Coca-Cola e grandes players industriais atesta a excelência da infraestrutura local.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">Risco de Vacância Histórica (Baixa)</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        A taxa de vacância para galpões Classe A+ na região é historicamente baixa.
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">⬇️</span>
+                            <div>
+                                <strong class="text-white">Escassez de Padrão A+:</strong> Há pouca oferta de imóveis com a qualidade do ativo Shopee (14m pé-direito, 300 docas, climatizado).
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">⬆️</span>
+                            <div>
+                                <strong class="text-white">Demanda do E-commerce:</strong> O crescimento exponencial do e-commerce no Nordeste mantém a pressão sobre a ocupação.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">📈</span>
+                            <div>
+                                <strong class="text-white">Valorização Contínua:</strong> A raridade de ativos de alta especificidade garante valorização contínua, independentemente do ciclo imobiliário.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 2. Fator Estratégico (BTS) -->
+    <section id="contrato" class="py-24 bg-[#141414] section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Fator Estratégico: <span class="text-gold">Contrato BTS de 10 Anos</span>
+            </h2>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">A Segurança da Locação Sob Medida</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        O imóvel foi desenvolvido sob o regime *Build-to-Suit* (BTS), seguindo especificações rigorosas da própria Shopee.
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">✓</span>
+                            <div>
+                                <strong class="text-white">Comprometimento Máximo:</strong> O investimento prévio da Locatária no projeto cria uma barreira de saída altíssima, tornando economicamente inviável a desocupação.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">✓</span>
+                            <div>
+                                <strong class="text-white">Previsibilidade Total:</strong> O prazo de 10 anos garante estabilidade de fluxo de renda que excede os ciclos econômicos de curto prazo.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">✓</span>
+                            <div>
+                                <strong class="text-white">Isenção de Custos:</strong> O contrato BTS transfere à Locatária a responsabilidade integral pela manutenção (corretiva e preventiva), isentando o proprietário desses custos.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">Locatário: Solidez Global (Shopee)</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        A solidez do investimento é garantida pela capacidade financeira da Locatária, pertencente ao grupo Sea Limited, listado na Bolsa de Nova York (NYSE).
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">★</span>
+                            <div>
+                                <strong class="text-white">Risco de Inadimplência Mínimo:</strong> Capacidade de pagamento de aluguel (R$ 828.000,00/mês) está amplamente dentro da capacidade operacional de uma corporação global.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">★</span>
+                            <div>
+                                <strong class="text-white">Valorização Contábil:</strong> Contratos de longo prazo com inquilinos AAA são valorizados para fins de securitização e aumentam a liquidez institucional do ativo.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <!-- SUBSEÇÃO DE RISCO/LIQUIDEZ -->
+                <div class="lg:col-span-2 mt-8 p-8 bg-[#222] rounded-xl border border-gold">
+                    <h3 class="text-2xl font-bold text-gold mb-4 text-center">ANÁLISE DE LIQUIDEZ E EXPOSIÇÃO AO RISCO</h3>
+                    <p class="text-lg text-gray-400 text-center max-w-4xl mx-auto">
+                        O ativo conjuga a previsibilidade de um título de dívida (via renda BTS) com a valorização de um ativo real. O risco de vacância é transferido por 10 anos. A liquidez futura é assegurada pelas especificações construtivas únicas (Climatização Total e 300 Docas).
+                    </p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 3. Detalhes Técnicos e Engenharia -->
+    <section id="engenharia" class="py-24 section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Engenharia de Performance: <span class="text-gold">O Ativo *Future Proof* (ABL $115.000~m^{2}$)</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                
+                <!-- Feature 1: Docks -->
+                <div class="card-bg rounded-xl engineering-feature">
+                    <div class="feature-value">300</div>
+                    <h3 class="feature-title">DOCAS</h3>
+                    <p class="text-gray-400 text-sm">A capacidade de 300 docas é rara e essencial para operações de escala nacional. Garante a máxima velocidade de *Cross Docking* e minimiza o tempo de pátio (Truck Waiting Time).</p>
+                </div>
+
+                <!-- Feature 2: Climatização -->
+                <div class="card-bg rounded-xl engineering-feature">
+                    <div class="feature-value">100%</div>
+                    <h3 class="feature-title">CLIMATIZADO</h3>
+                    <p class="text-gray-400 text-sm">Um diferencial que transcende o padrão logístico, permitindo o armazenamento de cargas sensíveis (eletrônicos, farmacêuticos) e assegurando maior conforto e produtividade para a força de trabalho.</p>
+                </div>
+
+                <!-- Feature 3: Piso/Pé-Direito -->
+                <div class="card-bg rounded-xl engineering-feature">
+                    <div class="feature-value">5 t/m² | 14M</div>
+                    <h3 class="feature-title">PISO / PÉ-DIREITO</h3>
+                    <p class="text-gray-400 text-sm">O piso usinado de alta resistência ($5~t/m^{2}$) e o pé-direito de 14 metros são o padrão ouro (AAA), preparados para suportar sistemas internos de robótica e maximizar a cubagem.</p>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 4. Infraestrutura -->
+    <section id="infraestrutura" class="py-24 bg-[#141414] section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl font-bold mb-16 text-center text-white">
+                Sustentação Operacional: <span class="text-gold">Apoio ao Colaborador e Potência (Terreno $400.000~m^{2}$)</span>
+            </h2>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Coluna 1 -->
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">Infraestrutura Humana e Gestão</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        O padrão construtivo garante bem-estar, eficiência e retenção de talentos para a operação 24/7 da Shopee:
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🏢</span>
+                            <div>
+                                <strong class="text-white">Escritórios Corporativos:</strong> Espaços amplos e climatizados para back-office e gestão de estoque.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🍽️</span>
+                            <div>
+                                <strong class="text-white">Refeitório e Vestiários:</strong> Estrutura dimensionada para o volume de funcionários em múltiplos turnos.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🛡️</span>
+                            <div>
+                                <strong class="text-white">Guarita Blindada:</strong> Controle de acesso rigoroso de pessoas e veículos, protegendo a carga e o patrimônio.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Coluna 2 -->
+                <div class="card-bg p-10 rounded-2xl">
+                    <h3 class="text-3xl font-bold text-gold mb-4">Potência Elétrica e Flexibilidade de Pátio</h3>
+                    <p class="text-gray-300 text-lg mb-6">
+                        A demanda operacional exige infraestrutura de energia e logística externa superlativas. O terreno total é de $400.000~m^{2}$:
+                    </p>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">⚡</span>
+                            <div>
+                                <strong class="text-white">Potência Elétrica Muito Alta:</strong> Essencial para o sistema de climatização integral, automação e iluminação 24 horas.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">🅿️</span>
+                            <div>
+                                <strong class="text-white">Pátio de $120.000~m^{2}$:</strong> Capacidade para 2.500 carros e 300 carretas, garantindo fluidez e minimizando gargalos logísticos.
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-gold text-2xl mr-3 leading-none">📐</span>
+                            <div>
+                                <strong class="text-white">Espaço para Expansão Futura:</strong> O terreno de $400.000~m^{2}$ permite potencial expansão da ABL no futuro, agregando valor.
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- 5. Localização e Compliance -->
+    <section id="compliance" class="py-24 section-separator">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+                
+                <!-- Coluna 1 -->
+                <div>
+                    <h2 class="text-4xl font-bold text-gold mb-6">Localização *No-Risk*</h2>
+                    <h3 class="text-2xl font-semibold text-white mb-4">Simões Filho, Hub Logístico da Bahia</h3>
+                    <p class="text-gray-400 text-lg mb-6">
+                        O posicionamento na divisa imediata com Salvador garante agilidade na *Last Mile* e conexão facilitada com a BR-324, o principal corredor de escoamento de cargas do Nordeste.
+                    </p>
+                    <ul class="space-y-3 text-gray-400 card-bg p-6 rounded-lg">
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">📍</span>
+                            Referência em frente à Coca-Cola, atestando infraestrutura de ponta.
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">🚢</span>
+                            Acesso ágil aos Portos de Aratu-Candeias e Salvador (Integração Multimodal).
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">📈</span>
+                            Área consolidada com baixíssima vacância histórica para o segmento A+.
+                        </li>
+                    </ul>
+                </div>
+                
+                <!-- Coluna 2 -->
+                <div>
+                    <h2 class="text-4xl font-bold text-gold mb-6">Garantia Jurídica e Regularidade</h2>
+                    <h3 class="text-2xl font-semibold text-white mb-4">Regularidade Essencial para FIIs</h3>
+                    <p class="text-gray-400 text-lg mb-6">
+                        A total conformidade regulatória do ativo é um pilar da segurança patrimonial, minimizando riscos de multas, interdições ou litígios futuros.
+                    </p>
+                    <ul class="space-y-3 text-gray-400 card-bg p-6 rounded-lg">
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">✅</span>
+                            <strong class="text-white">AVCB (Auto de Vistoria do Corpo de Bombeiros):</strong> Propriedade totalmente regularizada e segurável.
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">✅</span>
+                            <strong class="text-white">Sistemas de Sprinklers ESFR:</strong> Sistema de combate a incêndio de resposta rápida, obrigatório para segurança de grandes volumes.
+                        </li>
+                        <li class="flex items-center">
+                            <span class="text-gold text-2xl mr-3 leading-none">✅</span>
+                            <strong class="text-white">Matrícula Livre de Ônus:</strong> Documentação perfeita, apta para qualquer processo de securitização ou revenda institucional.
+                        </li></ul></div>
+                        
+                    
+                    
+                </div>
+            </div>
+        
+    </section>
+
+    <!-- 6. Conclusão Final -->
+    <section id="contato" class="py-24 bg-gray-950 section-separator border-b border-gold">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-5xl font-extrabold mb-6 text-white">
+                O PRÓXIMO PASSO É A <span class="text-gold">DUE DILIGENCE</span>
+            </h2>
+            <p class="text-xl text-gray-400 mb-10">
+                O Solstice Nexus Group convida seu escritório para a análise final dos contratos, projetos e laudos. Abertura da Sala de Dados Privada mediante confirmação de interesse.
+            </p>
+            <a href="https://wa.me/5511956781382" target="_blank" class="inline-block px-12 py-5 text-2xl rounded-xl btn-premium shadow-2xl">
+                Agendar Reunião Confidencial
+            </a>
+            <p class="text-sm text-gray-600 mt-6">Acesso disponível apenas mediante validação de capital e Assinatura de NDA.</p>
+        </div>
+    </section>
+
+    <!-- RODAPÉ COMPLETO -->
+    <footer class="bg-black pt-16 pb-8 border-t border-gray-900">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Parte Superior do Rodapé -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12 border-b border-gray-800 pb-10">
+                
+                <div>
+                    <div class="text-2xl font-extrabold tracking-tight text-white mb-4">
+                        <span class="text-gold">SOLSTICE</span> NEXUS GROUP
+                    </div>
+                    <p class="text-gray-500 text-sm">
+                        Gestão de Ativos Reais e Patrimoniais de Alto Rendimento (High-Grade Real Estate).
+                    </p>
+                </div>
+
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Oportunidade</h5>
+                    <ul class="space-y-2 text-gray-500 text-sm">
+                        <li><a href="#financas" class="hover:text-gold transition">Análise Financeira</a></li>
+                        <li><a href="#contrato" class="hover:text-gold transition">Segurança Contratual (BTS)</a></li>
+                        <li><a href="#engenharia" class="hover:text-gold transition">Ficha Técnica do Ativo</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Contato Exclusivo</h5>
+                    <p class="text-gray-500 text-sm">
+                        Consultor Líder: <span class="text-gold">EQUIPE SOLSTICE NEXUS</span><br>
+                        Email: due.diligence@solsticenexus.com<br>
+                        Local: Salvador - BA | São Paulo - SP
+                    </p>
+                </div>
+
+                 <div>
+                    <h5 class="text-lg font-semibold text-white mb-4">Selo de Segurança &amp; Confidencialidade</h5>
+                    <div class="text-xs text-black bg-gold-accent p-3 rounded-lg font-black tracking-widest text-center shadow-md">
+                        RESTRICTED ACCESS | INSTITUTIONAL GRADE
+                    </div>
+                    <p class="text-gray-600 text-xs mt-3">
+                        Este documento é propriedade do Solstice Nexus Group.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Avisos Legais e Direitos Autorais -->
+            <div class="text-center text-gray-600 text-xs">
+                <p class="mb-2">© 2025 Solstice Nexus Group. Todos os Direitos Reservados. <br> O conteúdo é confidencial e não se destina a distribuição pública ou como consultoria financeira. </p>
+                <p class="font-bold text-red-700">AVISO DE RISCO AO INVESTIDOR:</p> 
+                <p>A rentabilidade passada de ativos reais não garante resultados futuros. Investimentos em ativos físicos estão sujeitos a flutuações de mercado. A análise de Due Diligence é de responsabilidade exclusiva do Investidor.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para carregar ícones Lucide -->
+    <script>
+        lucide.createIcons();
+    </script>
+
+
+</body></html>
